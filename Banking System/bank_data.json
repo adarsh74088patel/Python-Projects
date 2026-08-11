@@ -1,0 +1,24 @@
+{
+    "admins": [
+        {
+            "username": "admin",
+            "password": "admin123"
+        }
+    ],
+    "branch_managers": [
+        {
+            "branch_name": "123456789",
+            "ifsc": "BANK0001",
+            "username": "123",
+            "password": "123"
+        }
+    ],
+    "account_holders": [
+        {
+            "account_number": "10001",
+            "name": "Adarsh",
+            "password": "12345",
+            "balance": 5000
+        }
+    ]
+}

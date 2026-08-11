@@ -1,0 +1,31 @@
+{
+    "transactions": [
+        {
+            "account_number": 100000001,
+            "name": "Adarsh Patel",
+            "transaction_type": "Withdraw",
+            "amount": 2500.0,
+            "remaining_amount": 50000.0,
+            "date": "09/08/2026",
+            "time": "16:59:08"
+        },
+        {
+            "account_number": 100000001,
+            "name": "Adarsh Patel",
+            "transaction_type": "Withdraw",
+            "amount": 500.0,
+            "remaining_amount": 49500.0,
+            "date": "09/08/2026",
+            "time": "16:59:21"
+        },
+        {
+            "account_number": 100000001,
+            "name": "Adarsh Patel",
+            "transaction_type": "Deposit",
+            "amount": 200.0,
+            "remaining_amount": 49700.0,
+            "date": "09/08/2026",
+            "time": "16:59:38"
+        }
+    ]
+}

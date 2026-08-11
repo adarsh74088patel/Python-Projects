@@ -1,0 +1,18 @@
+{
+    "total_customers": 1,
+    "accounts": [
+        {
+            "account_number": 100000001,
+            "name": "Adarsh",
+            "date_of_birth": "06/08/2008",
+            "mobile": "9415055526",
+            "email": "adarshpatel14746@gmail.com",
+            "address": "Malikpur",
+            "account_type": "Saving",
+            "password": "123",
+            "balance": 49700.0,
+            "branch_ifsc": "BANK0001",
+            "status": "Active"
+        }
+    ]
+}
