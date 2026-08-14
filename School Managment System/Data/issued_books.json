@@ -1,0 +1,26 @@
+{
+    "issued_books": [
+        {
+            "issue_id": "I001",
+            "book_id": "B001",
+            "user_id": "S001",
+            "user_type": "Student",
+            "issue_date": "11/08/2026",
+            "due_date": "18/08/2026",
+            "return_date": null,
+            "fine": 0,
+            "status": "Issued"
+        },
+        {
+            "issue_id": "I002",
+            "book_id": "B002",
+            "user_id": "T001",
+            "user_type": "Teacher",
+            "issue_date": "11/08/2026",
+            "due_date": "25/08/2026",
+            "return_date": null,
+            "fine": 0,
+            "status": "Issued"
+        }
+    ]
+}

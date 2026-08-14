@@ -1,0 +1,67 @@
+{
+    "attendance": [
+        {
+            "attendance_id": "ATT001",
+            "student_id": "ST0001",
+            "student_name": "Adarsh",
+            "date": "08/08/2026",
+            "status": "Present",
+            "teacher_id": "T001",
+            "teacher_name": "Rahul Verma"
+        },
+        {
+            "attendance_id": "ATT002",
+            "student_id": "ST0001",
+            "student_name": "Adarsh",
+            "date": "09/08/2026",
+            "status": "Present",
+            "teacher_id": "T001",
+            "teacher_name": "Rahul Verma"
+        },
+        {
+            "attendance_id": "ATT003",
+            "student_id": "ST0001",
+            "student_name": "Adarsh",
+            "date": "10/08/2026",
+            "status": "Absent",
+            "teacher_id": "T002",
+            "teacher_name": "Priya Sharma"
+        },
+        {
+            "attendance_id": "ATT004",
+            "student_id": "ST0001",
+            "student_name": "Adarsh",
+            "date": "11/08/2026",
+            "status": "Present",
+            "teacher_id": "T001",
+            "teacher_name": "Rahul Verma"
+        },
+        {
+            "attendance_id": "ATT005",
+            "student_id": "ST0002",
+            "student_name": "Mohan",
+            "date": "08/08/2026",
+            "status": "Absent",
+            "teacher_id": "T001",
+            "teacher_name": "Rahul Verma"
+        },
+        {
+            "attendance_id": "ATT006",
+            "student_id": "ST0002",
+            "student_name": "Mohan",
+            "date": "09/08/2026",
+            "status": "Present",
+            "teacher_id": "T001",
+            "teacher_name": "Rahul Verma"
+        },
+        {
+            "attendance_id": "ATT007",
+            "student_id": "ST0002",
+            "student_name": "Mohan",
+            "date": "10/08/2026",
+            "status": "Present",
+            "teacher_id": "T002",
+            "teacher_name": "Priya Sharma"
+        }
+    ]
+}

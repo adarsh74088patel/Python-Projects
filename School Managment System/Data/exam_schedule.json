@@ -1,0 +1,115 @@
+{
+    "exam_schedule": {
+        "12": [
+            {
+                "exam_id": "EX001",
+                "exam_name": "Half Yearly Examination",
+                "subject": "Mathematics",
+                "date": "20/08/2026",
+                "day": "Thursday",
+                "start_time": "09:00 AM",
+                "end_time": "12:00 PM",
+                "room_no": "201"
+            },
+            {
+                "exam_id": "EX002",
+                "exam_name": "Half Yearly Examination",
+                "subject": "Physics",
+                "date": "22/08/2026",
+                "day": "Saturday",
+                "start_time": "09:00 AM",
+                "end_time": "12:00 PM",
+                "room_no": "201"
+            },
+            {
+                "exam_id": "EX003",
+                "exam_name": "Half Yearly Examination",
+                "subject": "English",
+                "date": "24/08/2026",
+                "day": "Monday",
+                "start_time": "09:00 AM",
+                "end_time": "12:00 PM",
+                "room_no": "201"
+            }
+        ],
+
+        "10": [
+            {
+                "exam_id": "EX004",
+                "exam_name": "Half Yearly Examination",
+                "subject": "Science",
+                "date": "20/08/2026",
+                "day": "Thursday",
+                "start_time": "09:00 AM",
+                "end_time": "12:00 PM",
+                "room_no": "101"
+            },
+            {
+                "exam_id": "EX005",
+                "exam_name": "Half Yearly Examination",
+                "subject": "Mathematics",
+                "date": "22/08/2026",
+                "day": "Saturday",
+                "start_time": "09:00 AM",
+                "end_time": "12:00 PM",
+                "room_no": "101"
+            },
+            {
+                "exam_id": "EX006",
+                "exam_name": "Half Yearly Examination",
+                "subject": "English",
+                "date": "24/08/2026",
+                "day": "Monday",
+                "start_time": "09:00 AM",
+                "end_time": "12:00 PM",
+                "room_no": "101"
+            }
+        ],
+
+        "9": [
+            {
+                "exam_id": "EX007",
+                "exam_name": "Half Yearly Examination",
+                "subject": "Science",
+                "date": "21/08/2026",
+                "day": "Friday",
+                "start_time": "09:00 AM",
+                "end_time": "12:00 PM",
+                "room_no": "102"
+            },
+            {
+                "exam_id": "EX008",
+                "exam_name": "Half Yearly Examination",
+                "subject": "Mathematics",
+                "date": "23/08/2026",
+                "day": "Sunday",
+                "start_time": "09:00 AM",
+                "end_time": "12:00 PM",
+                "room_no": "102"
+            }
+        ],
+
+        "8": [
+            {
+                "exam_id": "EX009",
+                "exam_name": "Half Yearly Examination",
+                "subject": "Mathematics",
+                "date": "21/08/2026",
+                "day": "Friday",
+                "start_time": "09:00 AM",
+                "end_time": "12:00 PM",
+                "room_no": "103"
+            },
+            {
+                "exam_id": "EX010",
+                "exam_name": "Half Yearly Examination",
+                "subject": "Science",
+                "date": "23/08/2026",
+                "day": "Sunday",
+                "start_time": "09:00 AM",
+                "end_time": "12:00 PM",
+                "room_no": "103"
+            }
+        ]
+    }
+}

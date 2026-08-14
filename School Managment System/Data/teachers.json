@@ -1,0 +1,36 @@
+{
+    "total-teachers" : [2],
+    "teachers": [
+        {
+            "teacher_id": "T001",
+            "name": "Rahul Verma",
+            "date_of_birth": "12/05/1985",
+            "gender": "Male",
+            "mobile": "1234567890",
+            "email": "rahul.verma@school.com",
+            "address": "Lucknow",
+            "qualification": "M.Sc, B.Ed",
+            "specialization": "Mathematics",
+            "subject": "Mathematics",
+            "class_teacher" : "12",
+            "experience": "6 years",
+            "password" : "123456",
+            "joining_date": "10/04/2022"
+        },
+        {
+            "teacher_id": "T002",
+            "name": "Priya Sharma",
+            "date_of_birth": "25/09/1988",
+            "gender": "Female",
+            "mobile": "9876500002",
+            "email": "priya.sharma@school.com",
+            "address": "Kanpur",
+            "qualification": "M.Sc, B.Ed",
+            "specialization": "Science",
+            "subject": "Science",
+            "experience": "5 years",
+            "password" : "123456",
+            "joining_date": "15/06/2023"
+        }
+    ]
+}

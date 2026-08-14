@@ -1,0 +1,40 @@
+{
+    "homework": [
+        {
+            "homework_id": "HW001",
+            "class": "12",
+            "subject": "Mathematics",
+            "teacher": "Rahul Verma",
+            "title": "Quadratic Equations",
+            "description": "Solve questions 1 to 15 from Chapter 4.",
+            "date": "11/08/2026"
+        },
+        {
+            "homework_id": "HW002",
+            "class": "10",
+            "subject": "Science",
+            "teacher": "Priya Sharma",
+            "title": "Chemical Reactions",
+            "description": "Write and balance 10 chemical equations.",
+            "date": "11/08/2026"
+        },
+        {
+            "homework_id": "HW003",
+            "class": "12",
+            "subject": "English",
+            "teacher": "Amit Singh",
+            "title": "Essay Writing",
+            "description": "Write an essay on Environmental Protection.",
+            "date": "11/08/2026"
+        },
+        {
+            "homework_id": "HW004",
+            "class": "12",
+            "subject": "English",
+            "teacher": "Rahul Verma",
+            "title": "New Sotory Writing",
+            "description": "Write a new story ",
+            "date": "13/08/2026"
+        }
+    ]
+}

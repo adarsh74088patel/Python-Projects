@@ -1,0 +1,41 @@
+{
+    "principals": [
+        {
+            "principal_id": "P001",
+            "username": "principal",
+            "password": "principal123",
+            "name": "Rajesh Kumar",
+            "status": "Active"
+        }
+    ],
+
+    "managers": [
+        {
+            "manager_id": "M001",
+            "username": "manager",
+            "password": "manager123",
+            "name": "Amit Sharma",
+            "status": "Active"
+        }
+    ],
+
+    "librarians": [
+        {
+            "librarian_id": "L001",
+            "username": "librarian",
+            "password": "library123",
+            "name": "Suresh Verma",
+            "status": "Active"
+        }
+    ],
+
+    "admins": [
+        {
+            "admin_id": "A001",
+            "username": "admin",
+            "password": "admin123",
+            "name": "School Administrator",
+            "status": "Active"
+        }
+    ]
+}

@@ -1,0 +1,535 @@
+{
+    "teacher_timetable": {
+        
+        "T001": {
+            "teacher_id": "T001",
+            "teacher_name": "Rahul Verma",
+            "timetable": {
+                
+                "Monday": [
+                    {
+                        "bell": 1,
+                        "start_time": "08:00 AM",
+                        "end_time": "08:45 AM",
+                        "class": "10-A",
+                        "subject": "Mathematics",
+                        "room_no": "201"
+                    },
+                    {
+                        "bell": 2,
+                        "start_time": "08:45 AM",
+                        "end_time": "09:30 AM",
+                        "class": "12-A",
+                        "subject": "Mathematics",
+                        "room_no": "301"
+                    },
+                    {
+                        "bell": 3,
+                        "start_time": "09:30 AM",
+                        "end_time": "10:15 AM",
+                        "class": "10-B",
+                        "subject": "Mathematics",
+                        "room_no": "202"
+                    },
+                    {
+                        "bell": 4,
+                        "start_time": "10:15 AM",
+                        "end_time": "11:00 AM",
+                        "class": "Free",
+                        "subject": null,
+                        "room_no": null
+                    },
+                    {
+                        "bell": 5,
+                        "start_time": "11:00 AM",
+                        "end_time": "11:45 AM",
+                        "class": "12-A",
+                        "subject": "Mathematics",
+                        "room_no": "301"
+                    }
+                ],
+
+                "Tuesday": [
+                    {
+                        "bell": 1,
+                        "start_time": "08:00 AM",
+                        "end_time": "08:45 AM",
+                        "class": "12-A",
+                        "subject": "Mathematics",
+                        "room_no": "301"
+                    },
+                    {
+                        "bell": 2,
+                        "start_time": "08:45 AM",
+                        "end_time": "09:30 AM",
+                        "class": "10-A",
+                        "subject": "Mathematics",
+                        "room_no": "201"
+                    },
+                    {
+                        "bell": 3,
+                        "start_time": "09:30 AM",
+                        "end_time": "10:15 AM",
+                        "class": "Free",
+                        "subject": null,
+                        "room_no": null
+                    },
+                    {
+                        "bell": 4,
+                        "start_time": "10:15 AM",
+                        "end_time": "11:00 AM",
+                        "class": "10-B",
+                        "subject": "Mathematics",
+                        "room_no": "202"
+                    },
+                    {
+                        "bell": 5,
+                        "start_time": "11:00 AM",
+                        "end_time": "11:45 AM",
+                        "class": "12-A",
+                        "subject": "Mathematics",
+                        "room_no": "301"
+                    }
+                ],
+
+                "Wednesday": [
+                    {
+                        "bell": 1,
+                        "start_time": "08:00 AM",
+                        "end_time": "08:45 AM",
+                        "class": "10-A",
+                        "subject": "Mathematics",
+                        "room_no": "201"
+                    },
+                    {
+                        "bell": 2,
+                        "start_time": "08:45 AM",
+                        "end_time": "09:30 AM",
+                        "class": "Free",
+                        "subject": null,
+                        "room_no": null
+                    },
+                    {
+                        "bell": 3,
+                        "start_time": "09:30 AM",
+                        "end_time": "10:15 AM",
+                        "class": "12-A",
+                        "subject": "Mathematics",
+                        "room_no": "301"
+                    },
+                    {
+                        "bell": 4,
+                        "start_time": "10:15 AM",
+                        "end_time": "11:00 AM",
+                        "class": "10-B",
+                        "subject": "Mathematics",
+                        "room_no": "202"
+                    },
+                    {
+                        "bell": 5,
+                        "start_time": "11:00 AM",
+                        "end_time": "11:45 AM",
+                        "class": "Free",
+                        "subject": null,
+                        "room_no": null
+                    }
+                ],
+
+                "Thursday": [
+                    {
+                        "bell": 1,
+                        "start_time": "08:00 AM",
+                        "end_time": "08:45 AM",
+                        "class": "Free",
+                        "subject": null,
+                        "room_no": null
+                    },
+                    {
+                        "bell": 2,
+                        "start_time": "08:45 AM",
+                        "end_time": "09:30 AM",
+                        "class": "10-A",
+                        "subject": "Mathematics",
+                        "room_no": "201"
+                    },
+                    {
+                        "bell": 3,
+                        "start_time": "09:30 AM",
+                        "end_time": "10:15 AM",
+                        "class": "12-A",
+                        "subject": "Mathematics",
+                        "room_no": "301"
+                    },
+                    {
+                        "bell": 4,
+                        "start_time": "10:15 AM",
+                        "end_time": "11:00 AM",
+                        "class": "10-B",
+                        "subject": "Mathematics",
+                        "room_no": "202"
+                    },
+                    {
+                        "bell": 5,
+                        "start_time": "11:00 AM",
+                        "end_time": "11:45 AM",
+                        "class": "Free",
+                        "subject": null,
+                        "room_no": null
+                    }
+                ],
+
+                "Friday": [
+                    {
+                        "bell": 1,
+                        "start_time": "08:00 AM",
+                        "end_time": "08:45 AM",
+                        "class": "12-A",
+                        "subject": "Mathematics",
+                        "room_no": "301"
+                    },
+                    {
+                        "bell": 2,
+                        "start_time": "08:45 AM",
+                        "end_time": "09:30 AM",
+                        "class": "10-A",
+                        "subject": "Mathematics",
+                        "room_no": "201"
+                    },
+                    {
+                        "bell": 3,
+                        "start_time": "09:30 AM",
+                        "end_time": "10:15 AM",
+                        "class": "Free",
+                        "subject": null,
+                        "room_no": null
+                    },
+                    {
+                        "bell": 4,
+                        "start_time": "10:15 AM",
+                        "end_time": "11:00 AM",
+                        "class": "10-B",
+                        "subject": "Mathematics",
+                        "room_no": "202"
+                    },
+                    {
+                        "bell": 5,
+                        "start_time": "11:00 AM",
+                        "end_time": "11:45 AM",
+                        "class": "12-A",
+                        "subject": "Mathematics",
+                        "room_no": "301"
+                    }
+                ],
+
+                "Saturday": [
+                    {
+                        "bell": 1,
+                        "start_time": "08:00 AM",
+                        "end_time": "08:45 AM",
+                        "class": "10-A",
+                        "subject": "Mathematics",
+                        "room_no": "201"
+                    },
+                    {
+                        "bell": 2,
+                        "start_time": "08:45 AM",
+                        "end_time": "09:30 AM",
+                        "class": "12-A",
+                        "subject": "Mathematics",
+                        "room_no": "301"
+                    },
+                    {
+                        "bell": 3,
+                        "start_time": "09:30 AM",
+                        "end_time": "10:15 AM",
+                        "class": "Free",
+                        "subject": null,
+                        "room_no": null
+                    },
+                    {
+                        "bell": 4,
+                        "start_time": "10:15 AM",
+                        "end_time": "11:00 AM",
+                        "class": "10-B",
+                        "subject": "Mathematics",
+                        "room_no": "202"
+                    },
+                    {
+                        "bell": 5,
+                        "start_time": "11:00 AM",
+                        "end_time": "11:45 AM",
+                        "class": "Free",
+                        "subject": null,
+                        "room_no": null
+                    }
+                ]
+            }
+        },
+
+
+        "T002": {
+            "teacher_id": "T002",
+            "teacher_name": "Priya Sharma",
+            "timetable": {
+
+                "Monday": [
+                    {
+                        "bell": 1,
+                        "start_time": "08:00 AM",
+                        "end_time": "08:45 AM",
+                        "class": "10-B",
+                        "subject": "Science",
+                        "room_no": "202"
+                    },
+                    {
+                        "bell": 2,
+                        "start_time": "08:45 AM",
+                        "end_time": "09:30 AM",
+                        "class": "10-A",
+                        "subject": "Science",
+                        "room_no": "201"
+                    },
+                    {
+                        "bell": 3,
+                        "start_time": "09:30 AM",
+                        "end_time": "10:15 AM",
+                        "class": "12-A",
+                        "subject": "Science",
+                        "room_no": "301"
+                    },
+                    {
+                        "bell": 4,
+                        "start_time": "10:15 AM",
+                        "end_time": "11:00 AM",
+                        "class": "Free",
+                        "subject": null,
+                        "room_no": null
+                    },
+                    {
+                        "bell": 5,
+                        "start_time": "11:00 AM",
+                        "end_time": "11:45 AM",
+                        "class": "10-B",
+                        "subject": "Science",
+                        "room_no": "202"
+                    }
+                ],
+
+                "Tuesday": [
+                    {
+                        "bell": 1,
+                        "start_time": "08:00 AM",
+                        "end_time": "08:45 AM",
+                        "class": "Free",
+                        "subject": null,
+                        "room_no": null
+                    },
+                    {
+                        "bell": 2,
+                        "start_time": "08:45 AM",
+                        "end_time": "09:30 AM",
+                        "class": "12-A",
+                        "subject": "Science",
+                        "room_no": "301"
+                    },
+                    {
+                        "bell": 3,
+                        "start_time": "09:30 AM",
+                        "end_time": "10:15 AM",
+                        "class": "10-A",
+                        "subject": "Science",
+                        "room_no": "201"
+                    },
+                    {
+                        "bell": 4,
+                        "start_time": "10:15 AM",
+                        "end_time": "11:00 AM",
+                        "class": "10-B",
+                        "subject": "Science",
+                        "room_no": "202"
+                    },
+                    {
+                        "bell": 5,
+                        "start_time": "11:00 AM",
+                        "end_time": "11:45 AM",
+                        "class": "Free",
+                        "subject": null,
+                        "room_no": null
+                    }
+                ],
+
+                "Wednesday": [
+                    {
+                        "bell": 1,
+                        "start_time": "08:00 AM",
+                        "end_time": "08:45 AM",
+                        "class": "10-A",
+                        "subject": "Science",
+                        "room_no": "201"
+                    },
+                    {
+                        "bell": 2,
+                        "start_time": "08:45 AM",
+                        "end_time": "09:30 AM",
+                        "class": "10-B",
+                        "subject": "Science",
+                        "room_no": "202"
+                    },
+                    {
+                        "bell": 3,
+                        "start_time": "09:30 AM",
+                        "end_time": "10:15 AM",
+                        "class": "Free",
+                        "subject": null,
+                        "room_no": null
+                    },
+                    {
+                        "bell": 4,
+                        "start_time": "10:15 AM",
+                        "end_time": "11:00 AM",
+                        "class": "12-A",
+                        "subject": "Science",
+                        "room_no": "301"
+                    },
+                    {
+                        "bell": 5,
+                        "start_time": "11:00 AM",
+                        "end_time": "11:45 AM",
+                        "class": "10-A",
+                        "subject": "Science",
+                        "room_no": "201"
+                    }
+                ],
+
+                "Thursday": [
+                    {
+                        "bell": 1,
+                        "start_time": "08:00 AM",
+                        "end_time": "08:45 AM",
+                        "class": "12-A",
+                        "subject": "Science",
+                        "room_no": "301"
+                    },
+                    {
+                        "bell": 2,
+                        "start_time": "08:45 AM",
+                        "end_time": "09:30 AM",
+                        "class": "Free",
+                        "subject": null,
+                        "room_no": null
+                    },
+                    {
+                        "bell": 3,
+                        "start_time": "09:30 AM",
+                        "end_time": "10:15 AM",
+                        "class": "10-A",
+                        "subject": "Science",
+                        "room_no": "201"
+                    },
+                    {
+                        "bell": 4,
+                        "start_time": "10:15 AM",
+                        "end_time": "11:00 AM",
+                        "class": "10-B",
+                        "subject": "Science",
+                        "room_no": "202"
+                    },
+                    {
+                        "bell": 5,
+                        "start_time": "11:00 AM",
+                        "end_time": "11:45 AM",
+                        "class": "12-A",
+                        "subject": "Science",
+                        "room_no": "301"
+                    }
+                ],
+
+                "Friday": [
+                    {
+                        "bell": 1,
+                        "start_time": "08:00 AM",
+                        "end_time": "08:45 AM",
+                        "class": "10-A",
+                        "subject": "Science",
+                        "room_no": "201"
+                    },
+                    {
+                        "bell": 2,
+                        "start_time": "08:45 AM",
+                        "end_time": "09:30 AM",
+                        "class": "12-A",
+                        "subject": "Science",
+                        "room_no": "301"
+                    },
+                    {
+                        "bell": 3,
+                        "start_time": "09:30 AM",
+                        "end_time": "10:15 AM",
+                        "class": "10-B",
+                        "subject": "Science",
+                        "room_no": "202"
+                    },
+                    {
+                        "bell": 4,
+                        "start_time": "10:15 AM",
+                        "end_time": "11:00 AM",
+                        "class": "Free",
+                        "subject": null,
+                        "room_no": null
+                    },
+                    {
+                        "bell": 5,
+                        "start_time": "11:00 AM",
+                        "end_time": "11:45 AM",
+                        "class": "10-A",
+                        "subject": "Science",
+                        "room_no": "201"
+                    }
+                ],
+
+                "Saturday": [
+                    {
+                        "bell": 1,
+                        "start_time": "08:00 AM",
+                        "end_time": "08:45 AM",
+                        "class": "Free",
+                        "subject": null,
+                        "room_no": null
+                    },
+                    {
+                        "bell": 2,
+                        "start_time": "08:45 AM",
+                        "end_time": "09:30 AM",
+                        "class": "10-B",
+                        "subject": "Science",
+                        "room_no": "202"
+                    },
+                    {
+                        "bell": 3,
+                        "start_time": "09:30 AM",
+                        "end_time": "10:15 AM",
+                        "class": "12-A",
+                        "subject": "Science",
+                        "room_no": "301"
+                    },
+                    {
+                        "bell": 4,
+                        "start_time": "10:15 AM",
+                        "end_time": "11:00 AM",
+                        "class": "10-A",
+                        "subject": "Science",
+                        "room_no": "201"
+                    },
+                    {
+                        "bell": 5,
+                        "start_time": "11:00 AM",
+                        "end_time": "11:45 AM",
+                        "class": "Free",
+                        "subject": null,
+                        "room_no": null
+                    }
+                ]
+            }
+        }
+    }
+}

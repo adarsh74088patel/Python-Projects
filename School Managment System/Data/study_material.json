@@ -1,0 +1,48 @@
+{
+    "study_material": [
+        {
+            "material_id": "SM001",
+            "class": "12",
+            "subject": "Mathematics",
+            "teacher_id": "T001",
+            "teacher_name": "Rahul Verma",
+            "title": "Quadratic Equations",
+            "description": "Complete chapter notes and explanation.",
+            "date": "11/08/2026",
+            "attachments": [
+                {
+                    "type": "YouTube",
+                    "title": "Quadratic Equations Video",
+                    "link": "https://www.youtube.com/watch?v=example1"
+                },
+                {
+                    "type": "Google Drive",
+                    "title": "Chapter Notes PDF",
+                    "link": "https://drive.google.com/example1"
+                }
+            ]
+        },
+        {
+            "material_id": "SM002",
+            "class": "12",
+            "subject": "Physics",
+            "teacher_id": "T002",
+            "teacher_name": "Priya Sharma",
+            "title": "Electrostatics",
+            "description": "Important concepts and formulas.",
+            "date": "11/08/2026",
+            "attachments": [
+                {
+                    "type": "YouTube",
+                    "title": "Electrostatics Lecture",
+                    "link": "https://www.youtube.com/watch?v=example2"
+                },
+                {
+                    "type": "Website",
+                    "title": "Extra Study Material",
+                    "link": "https://example.com/physics"
+                }
+            ]
+        }
+    ]
+}

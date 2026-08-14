@@ -1,0 +1,59 @@
+{
+    "timetable": [
+        {
+            "timetable_id": "TT001",
+            "class_id": "C10A",
+            "day": "Monday",
+            "period": 1,
+            "start_time": "08:00",
+            "end_time": "08:45",
+            "subject_id": "SUB001",
+            "teacher_id": "T001",
+            "room_no": "201"
+        },
+        {
+            "timetable_id": "TT002",
+            "class_id": "C10A",
+            "day": "Monday",
+            "period": 2,
+            "start_time": "08:45",
+            "end_time": "09:30",
+            "subject_id": "SUB002",
+            "teacher_id": "T002",
+            "room_no": "201"
+        },
+        {
+            "timetable_id": "TT003",
+            "class_id": "C10A",
+            "day": "Monday",
+            "period": 3,
+            "start_time": "09:30",
+            "end_time": "10:15",
+            "subject_id": "SUB003",
+            "teacher_id": "T002",
+            "room_no": "201"
+        },
+        {
+            "timetable_id": "TT004",
+            "class_id": "C9A",
+            "day": "Monday",
+            "period": 1,
+            "start_time": "08:00",
+            "end_time": "08:45",
+            "subject_id": "SUB001",
+            "teacher_id": "T001",
+            "room_no": "101"
+        },
+        {
+            "timetable_id": "TT005",
+            "class_id": "C9A",
+            "day": "Monday",
+            "period": 2,
+            "start_time": "08:45",
+            "end_time": "09:30",
+            "subject_id": "SUB003",
+            "teacher_id": "T002",
+            "room_no": "101"
+        }
+    ]
+}

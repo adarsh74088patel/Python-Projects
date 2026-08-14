@@ -1,0 +1,33 @@
+{
+    "total_students": [2],
+    "Students": [
+        {
+            "student_id": "ST0001",
+            "name": "Adarsh",
+            "DOB": "6-aug-2008",
+            "class": "12",
+            "section": "A",
+            "roll_no": "24",
+            "mobile": 9415055526,
+            "email": "adarshpatel14746@gmail.com",
+            "address": "malikpur Patijiyakhurd",
+            "user_name": "adarsh9415",
+            "password": "123",
+            "status": "Active"
+        },
+        {
+            "student_id": "ST0002",
+            "name": "Mohan",
+            "DOB": "12-sep-2007",
+            "class": "10",
+            "section": "B",
+            "roll_no": "23",
+            "mobile": 9838890642,
+            "email": "adarshpatel3090@gmail.com",
+            "address": "Chappiya",
+            "user_name": "mohan2585",
+            "password": "123456789",
+            "status": "Active"
+        }
+    ]
+}

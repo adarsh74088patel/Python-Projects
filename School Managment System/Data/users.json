@@ -1,0 +1,67 @@
+{
+    "users": [
+        {
+            "user_id": "ADM001",
+            "username": "admin",
+            "password": "admin123",
+            "role": "admin",
+            "status": "Active"
+        },
+        {
+            "user_id": "PRI001",
+            "username": "principal",
+            "password": "principal123",
+            "role": "principal",
+            "status": "Active"
+        },
+        {
+            "user_id": "MGR001",
+            "username": "manager",
+            "password": "manager123",
+            "role": "manager",
+            "status": "Active"
+        },
+        {
+            "user_id": "T001",
+            "username": "rahul.teacher",
+            "password": "teacher123",
+            "role": "teacher",
+            "status": "Active"
+        },
+        {
+            "user_id": "T002",
+            "username": "priya.teacher",
+            "password": "teacher123",
+            "role": "teacher",
+            "status": "Active"
+        },
+        {
+            "user_id": "S001",
+            "username": "adarsh.student",
+            "password": "student123",
+            "role": "student",
+            "status": "Active"
+        },
+        {
+            "user_id": "S002",
+            "username": "rohit.student",
+            "password": "student123",
+            "role": "student",
+            "status": "Active"
+        },
+        {
+            "user_id": "S003",
+            "username": "priya.student",
+            "password": "student123",
+            "role": "student",
+            "status": "DeActive"
+        },
+        {
+            "user_id": "S004",
+            "username": "aman.student",
+            "password": "student123",
+            "role": "student",
+            "status": "Active"
+        }
+    ]
+}

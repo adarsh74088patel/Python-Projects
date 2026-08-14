@@ -1,0 +1,38 @@
+{
+    "books": [
+        {
+            "book_id": "B001",
+            "title": "Python Programming",
+            "author": "Eric Matthes",
+            "category": "Programming",
+            "publisher": "No Starch Press",
+            "isbn": "9781593279288",
+            "edition": "3rd",
+            "publication_year": 2023,
+            "language": "English",
+            "pages": 544,
+            "price": 650,
+            "quantity": 5,
+            "available_quantity": 4,
+            "shelf_number": "A-01",
+            "status": "Available"
+        },
+        {
+            "book_id": "B002",
+            "title": "Wings of Fire",
+            "author": "A.P.J. Abdul Kalam",
+            "category": "Biography",
+            "publisher": "Universities Press",
+            "isbn": "9788173711466",
+            "edition": "1st",
+            "publication_year": 1999,
+            "language": "English",
+            "pages": 180,
+            "price": 250,
+            "quantity": 3,
+            "available_quantity": 3,
+            "shelf_number": "B-02",
+            "status": "Available"
+        }
+    ]
+}

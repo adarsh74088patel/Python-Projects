@@ -1,0 +1,49 @@
+{
+    "fees": [
+        {
+            "student_id": "ST0001",
+            "student_name": "Adarsh",
+            "class": "10-A",
+            "total_fee": 20000,
+            "paid_fee": 15000,
+            "pending_fee": 5000,
+            "status": "Pending"
+        },
+        {
+            "student_id": "ST0002",
+            "student_name": "Aman",
+            "class": "10-A",
+            "total_fee": 20000,
+            "paid_fee": 20000,
+            "pending_fee": 0,
+            "status": "Paid"
+        },
+        {
+            "student_id": "ST0003",
+            "student_name": "Priya",
+            "class": "9-B",
+            "total_fee": 18000,
+            "paid_fee": 10000,
+            "pending_fee": 8000,
+            "status": "Pending"
+        },
+        {
+            "student_id": "ST0004",
+            "student_name": "Anjali",
+            "class": "9-B",
+            "total_fee": 18000,
+            "paid_fee": 18000,
+            "pending_fee": 0,
+            "status": "Paid"
+        },
+        {
+            "student_id": "ST0005",
+            "student_name": "Vivek",
+            "class": "8-A",
+            "total_fee": 16000,
+            "paid_fee": 8000,
+            "pending_fee": 8000,
+            "status": "Pending"
+        }
+    ]
+}

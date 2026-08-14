@@ -1,0 +1,31 @@
+{
+    "notices": [
+        {
+            "notice_id": "N001",
+            "title": "Independence Day Holiday",
+            "message": "School will remain closed on 15 August 2026.",
+            "posted_by": "P001",
+            "date": "11/08/2026",
+            "time": "10:30:00",
+            "status": "Active"
+        },
+        {
+            "notice_id": "N002",
+            "title": "Half Yearly Examination",
+            "message": "Half yearly examinations will begin from 20 August 2026.",
+            "posted_by": "P001",
+            "date": "11/08/2026",
+            "time": "11:00:00",
+            "status": "Active"
+        },
+        {
+            "notice_id": "N003",
+            "title": "Staff Meeting",
+            "message": "All teachers must attend the staff meeting at 3 PM.",
+            "posted_by": "P001",
+            "date": "11/08/2026",
+            "time": "12:00:00",
+            "status": "Active"
+        }
+    ]
+}
